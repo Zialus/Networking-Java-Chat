@@ -39,7 +39,7 @@ jobs:
           yamllint_flags: .github
 
       - name: 📝 Run markdownlint
-        uses: reviewdog/action-markdownlint@f8e8c509d6e706db79bb39c1c506c968f1a66b82  # v0.32.0
+        uses: reviewdog/action-markdownlint@75adfd11b700cea77130d08584e2706152ab28fd  # v0.34.2
         with:
           reporter: github-pr-review
           markdownlint_flags: "**/*.md"
