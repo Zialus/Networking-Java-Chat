@@ -33,7 +33,7 @@ jobs:
           reporter: github-pr-review
 
       - name: 🧪 Run yamllint
-        uses: reviewdog/action-yamllint@072d1a6ca6f5a03de10f492f6119fcbc8d47302b  # v1.25.4
+        uses: reviewdog/action-yamllint@e5db7c3d66cd768d5f96082a8f964f8bdeef9130  # v1.26.2
         with:
           reporter: github-pr-review
           yamllint_flags: .github
